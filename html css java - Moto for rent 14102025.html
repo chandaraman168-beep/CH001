@@ -1,0 +1,1345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moto For Rent in Cambodia | CambodiaHousing.com</title>
+    <meta name="description" content="Find motorbikes for rent in Cambodia. Browse scooters, automatic bikes, manual motorcycles, and touring bikes across Phnom Penh, Siem Reap, and more.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* CSS Variables for Theme Colors */
+        :root {
+            --primary-blue: #1a4b8c;
+            --secondary-blue: #2c6cb0;
+            --accent-yellow: #f9c80e;
+            --white: #ffffff;
+            --light-gray: #f5f5f5;
+            --dark-gray: #333333;
+            --text-color: #444444;
+            --border-radius: 8px;
+            --box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s ease;
+        }
+
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: var(--text-color);
+            line-height: 1.6;
+            background-color: var(--white);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: var(--accent-yellow);
+            color: var(--dark-gray);
+            border: none;
+            border-radius: var(--border-radius);
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .btn:hover {
+            background-color: #e6b80a;
+            transform: translateY(-2px);
+        }
+
+        .btn-primary {
+            background-color: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: #153a6e;
+        }
+
+        .section-title {
+            text-align: center;
+            margin: 50px 0 30px;
+            color: var(--primary-blue);
+            font-size: 28px;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo h1 {
+            color: var(--primary-blue);
+            font-size: 24px;
+        }
+
+        .logo span {
+            color: var(--accent-yellow);
+        }
+
+        .user-actions {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .language-selector {
+            display: flex;
+            gap: 8px;
+        }
+
+        .language-selector button {
+            background: none;
+            border: 1px solid var(--primary-blue);
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+
+        .language-selector button.active {
+            background-color: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .language-selector button:hover:not(.active) {
+            background-color: #f0f0f0;
+        }
+
+        .user-actions a {
+            font-weight: 500;
+        }
+
+        .user-actions .btn {
+            padding: 8px 15px;
+            font-size: 14px;
+        }
+
+        .main-nav ul {
+            display: flex;
+            background-color: var(--primary-blue);
+        }
+
+        .main-nav li {
+            position: relative;
+        }
+
+        .main-nav a {
+            display: block;
+            padding: 15px 20px;
+            color: var(--white);
+            font-weight: 500;
+            transition: background-color 0.3s;
+        }
+
+        .main-nav a:hover,
+        .main-nav a.active {
+            background-color: var(--secondary-blue);
+        }
+
+        /* Page Header */
+        .page-header {
+            background: linear-gradient(rgba(26, 75, 140, 0.8), rgba(26, 75, 140, 0.9)), url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80') no-repeat center center;
+            background-size: cover;
+            color: var(--white);
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .page-header p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Main Content Layout */
+        .main-content {
+            margin: 30px 0;
+        }
+
+        /* Listings Header */
+        .listings-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .listings-header h2 {
+            font-size: 22px;
+            color: var(--primary-blue);
+        }
+
+        .results-count {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .sort-options {
+            display: flex;
+            gap: 15px;
+            font-size: 14px;
+        }
+
+        .sort-options select {
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            background-color: white;
+            font-size: 14px;
+        }
+
+        /* Moto Grid Layout */
+        .moto-rentals-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .moto-card {
+            background-color: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--box-shadow);
+            transition: var(--transition);
+            border: 1px solid #eaeaea;
+            position: relative;
+        }
+
+        .moto-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .moto-image {
+            height: 180px;
+            background-color: #eee;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .moto-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .moto-card:hover .moto-image img {
+            transform: scale(1.05);
+        }
+
+        .moto-badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: var(--accent-yellow);
+            color: var(--dark-gray);
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 12px;
+            z-index: 2;
+        }
+
+        .moto-featured {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: var(--primary-blue);
+            color: var(--white);
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 12px;
+            z-index: 2;
+        }
+
+        .moto-details {
+            padding: 15px;
+        }
+
+        .moto-date {
+            font-size: 11px;
+            color: #666;
+            margin-bottom: 8px;
+        }
+
+        .moto-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--primary-blue);
+            line-height: 1.3;
+            height: 40px;
+            overflow: hidden;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+        }
+
+        .moto-location {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .moto-location i {
+            margin-right: 5px;
+            color: var(--primary-blue);
+        }
+
+        .moto-features {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+
+        .moto-price {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--primary-blue);
+            margin-bottom: 10px;
+        }
+
+        .moto-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .moto-actions .btn {
+            flex: 1;
+            text-align: center;
+            padding: 8px;
+            font-size: 14px;
+        }
+
+        /* Pagination */
+        .pagination {
+            display: flex;
+            justify-content: center;
+            margin-top: 40px;
+            gap: 5px;
+        }
+
+        .pagination a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            color: var(--text-color);
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .pagination a:hover,
+        .pagination a.active {
+            background-color: var(--primary-blue);
+            color: var(--white);
+            border-color: var(--primary-blue);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-blue);
+            color: var(--white);
+            padding: 50px 0 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .footer-column h3 {
+            margin-bottom: 20px;
+            font-size: 18px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background-color: var(--accent-yellow);
+        }
+
+        .footer-column ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-column a:hover {
+            color: var(--accent-yellow);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background-color: var(--accent-yellow);
+            color: var(--dark-gray);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 14px;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-content {
+            background-color: white;
+            border-radius: var(--border-radius);
+            width: 90%;
+            max-width: 600px;
+            max-height: 90vh;
+            overflow-y: auto;
+            padding: 30px;
+            position: relative;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 24px;
+            cursor: pointer;
+            color: var(--dark-gray);
+        }
+
+        .modal-header {
+            margin-bottom: 20px;
+        }
+
+        .modal-header h2 {
+            color: var(--primary-blue);
+        }
+
+        .modal-body {
+            margin-bottom: 20px;
+        }
+
+        .modal-footer {
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+
+        /* Loading Animation */
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .loading-spinner {
+            border: 4px solid rgba(0, 0, 0, 0.1);
+            border-left-color: var(--primary-blue);
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 10px;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Moto Features Icons */
+        .moto-specs {
+            display: flex;
+            justify-content: space-between;
+            margin: 10px 0;
+            font-size: 12px;
+            color: #666;
+        }
+
+        .moto-spec {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 1200px) {
+            .moto-rentals-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 992px) {
+            .header-top {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .main-nav ul {
+                flex-wrap: wrap;
+            }
+            
+            .moto-rentals-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .listings-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 15px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .page-header h1 {
+                font-size: 30px;
+            }
+            
+            .moto-rentals-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .sort-options {
+                width: 100%;
+                justify-content: space-between;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .main-nav ul {
+                flex-direction: column;
+            }
+            
+            .main-nav li {
+                width: 100%;
+            }
+            
+            .user-actions {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .moto-actions {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <h1>Cambodia<span>Housing</span>.com</h1>
+                </div>
+                <div class="user-actions">
+                    <div class="language-selector">
+                        <button class="active">English</button>
+                        <button>ខ្មែរ</button>
+                    </div>
+                    <a href="#" class="sign-in-btn">Sign In</a>
+                    <a href="#" class="btn post-property-btn">Post Listing</a>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="for-rent.html">For Rent</a></li>
+                    <li><a href="for-sale.html">For Sale</a></li>
+                    <li><a href="apartment-condo.html">Apartment/Condo</a></li>
+                    <li><a href="commercial.html">Commercial</a></li>
+                    <li><a href="land.html">Land</a></li>
+                    <li><a href="car-rent.html">Car for Rent</a></li>
+                    <li><a href="moto-rent.html" class="active">Moto for Rent</a></li>
+                    <li><a href="expats-service.html">Expats Service</a></li>
+                    <li><a href="agents.html">Agents</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Moto For Rent in Cambodia</h1>
+            <p>Find your perfect rental motorbike from our extensive collection of scooters, automatic bikes, manual motorcycles, and touring bikes</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="main-content">
+            <!-- Moto Listings -->
+            <main class="listings">
+                <div class="listings-header">
+                    <div>
+                        <h2>Motos For Rent</h2>
+                        <div class="results-count">Showing <span id="showing-count">1-16</span> of <span id="total-count">64</span> vehicles</div>
+                    </div>
+                    <div class="sort-options">
+                        <select id="sort-motos">
+                            <option value="newest">Sort by: Newest</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="popular">Most Popular</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="loading" id="loading-indicator">
+                    <div class="loading-spinner"></div>
+                    <p>Loading motos...</p>
+                </div>
+
+                <div class="moto-rentals-grid" id="motos-container">
+                    <!-- Motos will be loaded here by JavaScript -->
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination" id="pagination-container">
+                    <!-- Pagination will be generated by JavaScript -->
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>About CambodiaHousing</h3>
+                    <p>Cambodia's premier real estate platform connecting buyers, sellers, renters, and agents across the country.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="for-rent.html">For Rent</a></li>
+                        <li><a href="for-sale.html">For Sale</a></li>
+                        <li><a href="apartment-condo.html">Apartment/Condo</a></li>
+                        <li><a href="moto-rent.html">Moto for Rent</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Moto Types</h3>
+                    <ul>
+                        <li><a href="#">Scooters</a></li>
+                        <li><a href="#">Automatic Bikes</a></li>
+                        <li><a href="#">Manual Motorcycles</a></li>
+                        <li><a href="#">Touring Bikes</a></li>
+                        <li><a href="#">Adventure Bikes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li>📍 Unit 812, #DDT Tower, Diamond Island, Khan Chamkar Mon, Phnom Penh</li>
+                        <li>📞 +855 95 789 219</li>
+                        <li>✉️ cam.properties168@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 CambodiaHousing.com. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Moto Detail Modal -->
+    <div class="modal" id="moto-modal">
+        <div class="modal-content">
+            <span class="close-modal" id="close-modal">&times;</span>
+            <div class="modal-header">
+                <h2 id="modal-title">Moto Details</h2>
+            </div>
+            <div class="modal-body" id="modal-body">
+                <!-- Moto details will be loaded here -->
+            </div>
+            <div class="modal-footer">
+                <button class="btn" id="close-modal-btn">Close</button>
+                <button class="btn btn-primary" id="contact-owner-btn">Contact Owner</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Moto data
+        const motos = [
+            {
+                id: 1,
+                title: "Honda Click 125i 2023 - Automatic Scooter",
+                location: "Phnom Penh",
+                features: "Automatic • 125cc • Fuel Efficient • Easy to Ride",
+                price: 8,
+                date: "1 day ago",
+                type: "scooter",
+                featured: true,
+                image: "https://images.unsplash.com/photo-1571068316344-75bc76f77890?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+                specs: {
+                    transmission: "Automatic",
+                    engine: "125cc",
+                    fuel: "Petrol",
+                    year: 2023,
+                    mileage: "45 km/L"
+                }
+            },
+            {
+                id: 2,
+                title: "Yamaha NMAX 155 2022 - Premium Scooter",
+                location: "Phnom Penh",
+                features: "Automatic • 155cc • ABS • Smart Key System",
+                price: 12,
+                date: "2 days ago",
+                type: "scooter",
+                featured: false,
+                image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+                specs: {
+                    transmission: "Automatic",
+                    engine: "155cc",
+                    fuel: "Petrol",
+                    year: 2022,
+                    mileage: "40 km/L"
+                }
+            },
+            {
+                id: 3,
+                title: "Honda CRF250L 2021 - Adventure Bike",
+                location: "Siem Reap",
+                features: "Manual • 250cc • Off-road Capable • Adventure Ready",
+                price: 18,
+                date: "3 days ago",
+                type: "adventure",
+                featured: true,
+                image: "https://images.unsplash.com/photo-1558981806-ec527fa84c39?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+                specs: {
+                    transmission: "Manual",
+                    engine: "250cc",
+                    fuel: "Petrol",
+                    year: 2021,
+                    mileage: "30 km/L"
+                }
+            },
+            {
+                id: 4,
+                title: "Yamaha MT-15 2022 - Sport Bike",
+                location: "Phnom Penh",
+                features: "Manual • 155cc • Sporty • Agile Handling",
+                price: 15,
+                date: "4 days ago",
+                type: "sport",
+                featured: false,
+                image: "https://images.unsplash.com/photo-1571068316344-75bc76f77890?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+                specs: {
+                    transmission: "Manual",
+                    engine: "155cc",
+                    fuel: "Petrol",
+                    year: 2022,
+                    mileage: "45 km/L"
+                }
+            },
+            {
+                id: 5,
+                title: "Honda Air Blade 150 2023 - Executive Scooter",
+                location: "Phnom Penh",
+                features: "Automatic • 150cc • CBS • Idling Stop System",
+                price: 10,
+                date: "5 days ago",
+                type: "scooter",
+                featured: false,
+                image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+                specs: {
+                    transmission: "Automatic",
+                    engine: "150cc",
+                    fuel: "Petrol",
+                    year: 2023,
+                    mileage: "42 km/L"
+                }
+            },
+            {
+                id: 6,
+                title: "Kawasaki Versys 650 2020 - Touring Bike",
+                location: "Sihanoukville",
+                features: "Manual • 650cc • Comfortable • Long Distance",
+                price: 25,
+                date: "6 days ago",
+                type: "touring",
+                featured: false,
+                image: "https://images.unsplash.com/photo-1558981806-ec527fa84c39?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+                specs: {
+                    transmission: "Manual",
+                    engine: "650cc",
+                    fuel: "Petrol",
+                    year: 2020,
+                    mileage: "22 km/L"
+                }
+            },
+            {
+                id: 7,
+                title: "Honda PCX 160 2022 - Premium Scooter",
+                location: "Phnom Penh",
+                features: "Automatic • 160cc • LED Lights • Smart Technology",
+                price: 14,
+                date: "1 week ago",
+                type: "scooter",
+                featured: false,
+                image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+                specs: {
+                    transmission: "Automatic",
+                    engine: "160cc",
+                    fuel: "Petrol",
+                    year: 2022,
+                    mileage: "45 km/L"
+                }
+            },
+            {
+                id: 8,
+                title: "Suzuki V-Strom 650 2021 - Adventure Tourer",
+                location: "Battambang",
+                features: "Manual • 650cc • Adventure • Comfortable Seat",
+                price: 28,
+                date: "1 week ago",
+                type: "adventure",
+                featured: true,
+                image: "https://images.unsplash.com/photo-1558981806-ec527fa84c39?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+                specs: {
+                    transmission: "Manual",
+                    engine: "650cc",
+                    fuel: "Petrol",
+                    year: 2021,
+                    mileage: "25 km/L"
+                }
+            },
+            {
+                id: 9,
+                title: "Honda Wave 110i 2023 - Economy Bike",
+                location: "Kampong Cham",
+                features: "Semi-Auto • 110cc • Fuel Efficient • Reliable",
+                price: 6,
+                date: "1 week ago",
+                type: "economy",
+                featured: false,
+                image: "https://images.unsplash.com/photo-1571068316344-75bc76f77890?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+                specs: {
+                    transmission: "Semi-Auto",
+                    engine: "110cc",
+                    fuel: "Petrol",
+                    year: 2023,
+                    mileage: "60 km/L"
+                }
+            },
+            {
+                id: 10,
+                title: "Yamaha R15 V3 2022 - Sport Bike",
+                location: "Phnom Penh",
+                features: "Manual • 155cc • Sport • VVA Technology",
+                price: 16,
+                date: "2 weeks ago",
+                type: "sport",
+                featured: false,
+                image: "https://images.unsplash.com/photo-1571068316344-75bc76f77890?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+                specs: {
+                    transmission: "Manual",
+                    engine: "155cc",
+                    fuel: "Petrol",
+                    year: 2022,
+                    mileage: "40 km/L"
+                }
+            },
+            {
+                id: 11,
+                title: "Honda ADV 150 2022 - Adventure Scooter",
+                location: "Siem Reap",
+                features: "Automatic • 150cc • Adventure Style • Long Travel",
+                price: 13,
+                date: "2 weeks ago",
+                type: "adventure",
+                featured: false,
+                image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+                specs: {
+                    transmission: "Automatic",
+                    engine: "150cc",
+                    fuel: "Petrol",
+                    year: 2022,
+                    mileage: "45 km/L"
+                }
+            },
+            {
+                id: 12,
+                title: "Kawasaki Ninja 400 2021 - Sport Bike",
+                location: "Phnom Penh",
+                features: "Manual • 400cc • Sport • Lightweight",
+                price: 22,
+                date: "3 weeks ago",
+                type: "sport",
+                featured: false,
+                image: "https://images.unsplash.com/photo-1571068316344-75bc76f77890?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+                specs: {
+                    transmission: "Manual",
+                    engine: "400cc",
+                    fuel: "Petrol",
+                    year: 2021,
+                    mileage: "28 km/L"
+                }
+            },
+            {
+                id: 13,
+                title: "Honda Super Cub C125 2023 - Classic",
+                location: "Kampot",
+                features: "Semi-Auto • 125cc • Classic Design • Reliable",
+                price: 11,
+                date: "3 weeks ago",
+                type: "classic",
+                featured: true,
+                image: "https://images.unsplash.com/photo-1571068316344-75bc76f77890?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+                specs: {
+                    transmission: "Semi-Auto",
+                    engine: "125cc",
+                    fuel: "Petrol",
+                    year: 2023,
+                    mileage: "55 km/L"
+                }
+            },
+            {
+                id: 14,
+                title: "Yamaha XMAX 300 2022 - Maxi Scooter",
+                location: "Phnom Penh",
+                features: "Automatic • 300cc • Maxi Scooter • Touring Comfort",
+                price: 20,
+                date: "4 weeks ago",
+                type: "touring",
+                featured: false,
+                image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+                specs: {
+                    transmission: "Automatic",
+                    engine: "300cc",
+                    fuel: "Petrol",
+                    year: 2022,
+                    mileage: "30 km/L"
+                }
+            },
+            {
+                id: 15,
+                title: "Honda Dream 125i 2023 - Daily Commuter",
+                location: "Phnom Penh",
+                features: "Semi-Auto • 125cc • Economical • Easy Maintenance",
+                price: 7,
+                date: "1 month ago",
+                type: "economy",
+                featured: false,
+                image: "https://images.unsplash.com/photo-1571068316344-75bc76f77890?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+                specs: {
+                    transmission: "Semi-Auto",
+                    engine: "125cc",
+                    fuel: "Petrol",
+                    year: 2023,
+                    mileage: "50 km/L"
+                }
+            },
+            {
+                id: 16,
+                title: "BMW G310GS 2021 - Adventure Bike",
+                location: "Sihanoukville",
+                features: "Manual • 313cc • BMW Quality • Adventure Ready",
+                price: 30,
+                date: "1 month ago",
+                type: "adventure",
+                featured: false,
+                image: "https://images.unsplash.com/photo-1558981806-ec527fa84c39?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+                specs: {
+                    transmission: "Manual",
+                    engine: "313cc",
+                    fuel: "Petrol",
+                    year: 2021,
+                    mileage: "32 km/L"
+                }
+            }
+        ];
+
+        // DOM Elements
+        const motosContainer = document.getElementById('motos-container');
+        const paginationContainer = document.getElementById('pagination-container');
+        const loadingIndicator = document.getElementById('loading-indicator');
+        const showingCount = document.getElementById('showing-count');
+        const totalCount = document.getElementById('total-count');
+        const sortSelect = document.getElementById('sort-motos');
+        const motoModal = document.getElementById('moto-modal');
+        const closeModalBtn = document.getElementById('close-modal');
+        const closeModalBtn2 = document.getElementById('close-modal-btn');
+        const contactOwnerBtn = document.getElementById('contact-owner-btn');
+        const modalTitle = document.getElementById('modal-title');
+        const modalBody = document.getElementById('modal-body');
+
+        // State variables
+        let currentPage = 1;
+        const itemsPerPage = 8;
+        let filteredMotos = [...motos];
+        let currentSort = 'newest';
+
+        // Initialize the page
+        document.addEventListener('DOMContentLoaded', function() {
+            renderMotos();
+            setupEventListeners();
+        });
+
+        // Set up event listeners
+        function setupEventListeners() {
+            // Sort functionality
+            sortSelect.addEventListener('change', function() {
+                currentSort = this.value;
+                sortMotos();
+                renderMotos();
+            });
+
+            // Modal functionality
+            closeModalBtn.addEventListener('click', closeModal);
+            closeModalBtn2.addEventListener('click', closeModal);
+            contactOwnerBtn.addEventListener('click', contactOwner);
+            
+            // Close modal when clicking outside
+            window.addEventListener('click', function(event) {
+                if (event.target === motoModal) {
+                    closeModal();
+                }
+            });
+
+            // Language selector
+            const languageButtons = document.querySelectorAll('.language-selector button');
+            languageButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    languageButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                });
+            });
+
+            // Sign in and post listing buttons
+            document.querySelector('.sign-in-btn').addEventListener('click', function(e) {
+                e.preventDefault();
+                alert('Sign in functionality would be implemented here');
+            });
+
+            document.querySelector('.post-property-btn').addEventListener('click', function(e) {
+                e.preventDefault();
+                alert('Post listing functionality would be implemented here');
+            });
+        }
+
+        // Render motos based on current state
+        function renderMotos() {
+            // Show loading indicator
+            loadingIndicator.style.display = 'block';
+            motosContainer.innerHTML = '';
+
+            // Calculate pagination
+            const startIndex = (currentPage - 1) * itemsPerPage;
+            const endIndex = startIndex + itemsPerPage;
+            const motosToShow = filteredMotos.slice(startIndex, endIndex);
+
+            // Simulate loading delay
+            setTimeout(() => {
+                // Hide loading indicator
+                loadingIndicator.style.display = 'none';
+
+                // Update results count
+                showingCount.textContent = `${startIndex + 1}-${Math.min(endIndex, filteredMotos.length)}`;
+                totalCount.textContent = filteredMotos.length;
+
+                // Render motos
+                motosToShow.forEach(moto => {
+                    const motoCard = createMotoCard(moto);
+                    motosContainer.appendChild(motoCard);
+                });
+
+                // Render pagination
+                renderPagination();
+            }, 500);
+        }
+
+        // Create a moto card element
+        function createMotoCard(moto) {
+            const card = document.createElement('div');
+            card.className = 'moto-card';
+            card.dataset.id = moto.id;
+
+            card.innerHTML = `
+                <div class="moto-image">
+                    <img src="${moto.image}" alt="${moto.title}">
+                    <div class="moto-badge">For Rent</div>
+                    ${moto.featured ? '<div class="moto-featured">Featured</div>' : ''}
+                </div>
+                <div class="moto-details">
+                    <div class="moto-date">Posted: ${moto.date}</div>
+                    <h3 class="moto-title">${moto.title}</h3>
+                    <div class="moto-location">
+                        <i class="fas fa-map-marker-alt"></i> ${moto.location}
+                    </div>
+                    <div class="moto-specs">
+                        <div class="moto-spec">
+                            <i class="fas fa-cog"></i> ${moto.specs.transmission}
+                        </div>
+                        <div class="moto-spec">
+                            <i class="fas fa-tachometer-alt"></i> ${moto.specs.engine}
+                        </div>
+                        <div class="moto-spec">
+                            <i class="fas fa-gas-pump"></i> ${moto.specs.fuel}
+                        </div>
+                    </div>
+                    <div class="moto-features">${moto.features}</div>
+                    <div class="moto-price">$${moto.price}/day</div>
+                    <div class="moto-actions">
+                        <a href="#" class="btn view-details-btn">View Details</a>
+                        <a href="#" class="btn btn-primary contact-owner-btn">Contact Owner</a>
+                    </div>
+                </div>
+            `;
+
+            // Add event listeners to buttons
+            const viewDetailsBtn = card.querySelector('.view-details-btn');
+            const contactOwnerBtn = card.querySelector('.contact-owner-btn');
+
+            viewDetailsBtn.addEventListener('click', function(e) {
+                e.preventDefault();
+                e.stopPropagation();
+                showMotoDetails(moto.id);
+            });
+
+            contactOwnerBtn.addEventListener('click', function(e) {
+                e.preventDefault();
+                e.stopPropagation();
+                contactOwner(moto.id);
+            });
+
+            // Add click event to the whole card
+            card.addEventListener('click', function() {
+                showMotoDetails(moto.id);
+            });
+
+            return card;
+        }
+
+        // Render pagination
+        function renderPagination() {
+            const totalPages = Math.ceil(filteredMotos.length / itemsPerPage);
+            paginationContainer.innerHTML = '';
+
+            // Previous button
+            if (currentPage > 1) {
+                const prevLink = document.createElement('a');
+                prevLink.href = '#';
+                prevLink.innerHTML = '&laquo;';
+                prevLink.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    currentPage--;
+                    renderMotos();
+                });
+                paginationContainer.appendChild(prevLink);
+            }
+
+            // Page numbers
+            for (let i = 1; i <= totalPages; i++) {
+                const pageLink = document.createElement('a');
+                pageLink.href = '#';
+                pageLink.textContent = i;
+                if (i === currentPage) {
+                    pageLink.classList.add('active');
+                }
+                pageLink.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    currentPage = i;
+                    renderMotos();
+                });
+                paginationContainer.appendChild(pageLink);
+            }
+
+            // Next button
+            if (currentPage < totalPages) {
+                const nextLink = document.createElement('a');
+                nextLink.href = '#';
+                nextLink.innerHTML = '&raquo;';
+                nextLink.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    currentPage++;
+                    renderMotos();
+                });
+                paginationContainer.appendChild(nextLink);
+            }
+        }
+
+        // Sort motos
+        function sortMotos() {
+            switch (currentSort) {
+                case 'price-low':
+                    filteredMotos.sort((a, b) => a.price - b.price);
+                    break;
+                case 'price-high':
+                    filteredMotos.sort((a, b) => b.price - a.price);
+                    break;
+                case 'popular':
+                    // For demo purposes, we'll sort by whether it's featured
+                    filteredMotos.sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
+                    break;
+                case 'newest':
+                default:
+                    // Default sorting by date (newest first)
+                    // In a real app, you would parse the date strings
+                    filteredMotos.sort((a, b) => {
+                        // Simple demo sorting by ID (higher ID = newer)
+                        return b.id - a.id;
+                    });
+                    break;
+            }
+        }
+
+        // Show moto details in modal
+        function showMotoDetails(motoId) {
+            const moto = motos.find(m => m.id === motoId);
+            if (!moto) return;
+
+            modalTitle.textContent = moto.title;
+            modalBody.innerHTML = `
+                <div class="moto-image" style="height: 200px; margin-bottom: 20px;">
+                    <img src="${moto.image}" alt="${moto.title}" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <p><strong>Location:</strong> ${moto.location}</p>
+                <p><strong>Features:</strong> ${moto.features}</p>
+                <p><strong>Price:</strong> $${moto.price}/day</p>
+                <p><strong>Posted:</strong> ${moto.date}</p>
+                <p><strong>Type:</strong> ${moto.type.charAt(0).toUpperCase() + moto.type.slice(1)}</p>
+                <div class="moto-specs" style="margin: 15px 0; padding: 15px; background: #f9f9f9; border-radius: 8px;">
+                    <h4 style="margin-bottom: 10px;">Moto Specifications:</h4>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                        <div><strong>Transmission:</strong> ${moto.specs.transmission}</div>
+                        <div><strong>Engine:</strong> ${moto.specs.engine}</div>
+                        <div><strong>Fuel Type:</strong> ${moto.specs.fuel}</div>
+                        <div><strong>Year:</strong> ${moto.specs.year}</div>
+                        <div><strong>Fuel Efficiency:</strong> ${moto.specs.mileage}</div>
+                    </div>
+                </div>
+                <p>This ${moto.type} is available for rent in ${moto.location}. Perfect for ${getMotoUsage(moto.type)}. Contact the owner for more details and to schedule a test ride.</p>
+            `;
+
+            motoModal.style.display = 'flex';
+        }
+
+        // Helper function to suggest moto usage based on type
+        function getMotoUsage(type) {
+            switch(type) {
+                case 'scooter': return 'city commuting and daily errands';
+                case 'sport': return 'enthusiast riding and sporty performance';
+                case 'adventure': return 'off-road adventures and touring';
+                case 'touring': return 'long-distance travel and comfort';
+                case 'economy': return 'budget-friendly daily transportation';
+                case 'classic': return 'stylish city riding and leisure';
+                default: return 'various purposes';
+            }
+        }
+
+        // Close modal
+        function closeModal() {
+            motoModal.style.display = 'none';
+        }
+
+        // Contact owner
+        function contactOwner(motoId) {
+            const moto = motos.find(m => m.id === motoId);
+            if (moto) {
+                alert(`Contacting owner for: ${moto.title}\n\nIn a real application, this would open a contact form or show owner details.`);
+            } else {
+                alert('Contacting owner...');
+            }
+            closeModal();
+        }
+    </script>
+</body>
+</html>

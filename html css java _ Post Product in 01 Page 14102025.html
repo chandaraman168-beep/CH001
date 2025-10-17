@@ -1,0 +1,1881 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Property - Cambodia's Premier Real Estate Platform | CambodiaHousing.com</title>
+    <meta name="description" content="List your property for rent or sale on Cambodia's premier real estate platform. Reach thousands of potential buyers and renters across Phnom Penh, Siem Reap, and beyond.">
+    <meta name="keywords" content="Cambodia real estate, property for sale Cambodia, apartments for rent Phnom Penh, villas for sale, land for sale Cambodia, property listing">
+    <meta name="author" content="CambodiaHousing.com">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Post Property - Cambodia's Premier Real Estate Platform">
+    <meta property="og:description" content="List your property for rent or sale on Cambodia's premier real estate platform.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.cambodiahousing.com/post-property">
+    <meta property="og:image" content="https://www.cambodiahousing.com/images/og-image.jpg">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Post Property - Cambodia's Premier Real Estate Platform">
+    <meta name="twitter:description" content="List your property for rent or sale on Cambodia's premier real estate platform.">
+    <meta name="twitter:image" content="https://www.cambodiahousing.com/images/twitter-image.jpg">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.cambodiahousing.com/post-property">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Post Property - CambodiaHousing.com",
+      "description": "List your property for rent or sale on Cambodia's premier real estate platform",
+      "url": "https://www.cambodiahousing.com/post-property",
+      "publisher": {
+        "@type": "Organization",
+        "name": "CambodiaHousing.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.cambodiahousing.com/images/logo.png"
+        }
+      }
+    }
+    </script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* CSS Variables for Theme Colors */
+        :root {
+            --primary-blue: #1a4b8c;
+            --secondary-blue: #2c6cb0;
+            --accent-yellow: #f9c80e;
+            --white: #ffffff;
+            --light-gray: #f5f5f5;
+            --dark-gray: #333333;
+            --text-color: #444444;
+            --border-color: #e0e0e0;
+            --success-green: #28a745;
+            --error-red: #dc3545;
+            --warning-orange: #ffc107;
+            --shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: var(--text-color);
+            line-height: 1.6;
+            background-color: var(--white);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: color 0.3s;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: var(--accent-yellow);
+            color: var(--dark-gray);
+            border: none;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+            font-size: 16px;
+        }
+
+        .btn:hover {
+            background-color: #e6b80a;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        .btn-primary {
+            background-color: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: #153a6e;
+        }
+
+        .btn-secondary {
+            background-color: var(--light-gray);
+            color: var(--text-color);
+        }
+
+        .btn-secondary:hover {
+            background-color: #e0e0e0;
+        }
+
+        .btn-success {
+            background-color: var(--success-green);
+            color: var(--white);
+        }
+
+        .btn-success:hover {
+            background-color: #218838;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: var(--white);
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo h1 {
+            color: var(--primary-blue);
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        .logo span {
+            color: var(--accent-yellow);
+        }
+
+        .user-actions {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .language-selector {
+            position: relative;
+            display: inline-block;
+        }
+
+        .language-selector button {
+            background: none;
+            border: 1px solid var(--primary-blue);
+            padding: 8px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+
+        .language-selector button.active {
+            background-color: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .language-selector button:hover:not(.active) {
+            background-color: #f0f0f0;
+        }
+
+        .language-dropdown {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            background-color: white;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            z-index: 100;
+            display: none;
+        }
+
+        .language-dropdown.show {
+            display: block;
+        }
+
+        .language-dropdown button {
+            width: 100%;
+            border: none;
+            border-bottom: 1px solid var(--border-color);
+            border-radius: 0;
+            text-align: left;
+        }
+
+        .language-dropdown button:last-child {
+            border-bottom: none;
+        }
+
+        .user-actions a {
+            font-weight: 500;
+        }
+
+        .user-actions .btn {
+            padding: 8px 15px;
+            font-size: 14px;
+        }
+
+        .main-nav ul {
+            display: flex;
+            background-color: var(--primary-blue);
+            flex-wrap: wrap;
+        }
+
+        .main-nav li {
+            position: relative;
+        }
+
+        .main-nav a {
+            display: block;
+            padding: 15px 20px;
+            color: var(--white);
+            font-weight: 500;
+            transition: background-color 0.3s;
+            white-space: nowrap;
+        }
+
+        .main-nav a:hover {
+            background-color: var(--secondary-blue);
+        }
+
+        .main-nav a.active {
+            background-color: var(--secondary-blue);
+        }
+
+        /* Page Header */
+        .page-header {
+            background-color: var(--light-gray);
+            padding: 30px 0;
+            margin-bottom: 30px;
+        }
+
+        .page-header h1 {
+            color: var(--primary-blue);
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .breadcrumb {
+            display: flex;
+            gap: 10px;
+            font-size: 14px;
+        }
+
+        .breadcrumb a {
+            color: var(--secondary-blue);
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        .breadcrumb span {
+            color: var(--text-color);
+        }
+
+        /* Single Page Form Styles */
+        .single-page-form {
+            margin-bottom: 50px;
+        }
+
+        .form-container {
+            background-color: var(--white);
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+        }
+
+        .form-content {
+            padding: 30px;
+        }
+
+        .form-section {
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .form-section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+        .section-number {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            background-color: var(--primary-blue);
+            color: var(--white);
+            border-radius: 50%;
+            font-weight: 600;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+
+        .section-title {
+            color: var(--primary-blue);
+            font-size: 24px;
+            margin: 0;
+        }
+
+        .section-description {
+            color: var(--text-color);
+            margin-bottom: 20px;
+            margin-left: 51px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--dark-gray);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            font-size: 15px;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--primary-blue);
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(26, 75, 140, 0.2);
+        }
+
+        .form-row {
+            display: flex;
+            gap: 15px;
+        }
+
+        .form-row .form-group {
+            flex: 1;
+        }
+
+        .checkbox-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .checkbox-group input {
+            width: auto;
+        }
+
+        .checkbox-group label {
+            margin-bottom: 0;
+            font-weight: normal;
+        }
+
+        .amenities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .image-upload {
+            border: 2px dashed var(--border-color);
+            border-radius: 8px;
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 20px;
+            cursor: pointer;
+            transition: border-color 0.3s;
+        }
+
+        .image-upload:hover {
+            border-color: var(--primary-blue);
+        }
+
+        .image-upload i {
+            font-size: 40px;
+            color: var(--primary-blue);
+            margin-bottom: 15px;
+        }
+
+        .image-upload p {
+            margin-bottom: 10px;
+        }
+
+        .image-preview {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .preview-item {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            height: 150px;
+            background-color: #f0f0f0;
+        }
+
+        .preview-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .preview-item .remove-btn {
+            position: absolute;
+            top: 5px;
+            right: 5px;
+            background-color: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 25px;
+            height: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+
+        .price-preview {
+            background-color: var(--light-gray);
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+
+        .price-preview h3 {
+            margin-bottom: 15px;
+            color: var(--primary-blue);
+        }
+
+        .price-details {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+
+        .price-total {
+            font-weight: bold;
+            font-size: 18px;
+            color: var(--primary-blue);
+            border-top: 1px solid var(--border-color);
+            padding-top: 10px;
+            margin-top: 10px;
+        }
+
+        /* Form Validation Styles */
+        .form-group.error input,
+        .form-group.error select,
+        .form-group.error textarea {
+            border-color: var(--error-red);
+        }
+
+        .error-message {
+            color: var(--error-red);
+            font-size: 14px;
+            margin-top: 5px;
+            display: none;
+        }
+
+        .form-group.error .error-message {
+            display: block;
+        }
+
+        .success-message {
+            background-color: var(--success-green);
+            color: white;
+            padding: 15px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            display: none;
+        }
+
+        /* Loading Spinner */
+        .spinner {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255,255,255,.3);
+            border-radius: 50%;
+            border-top-color: #fff;
+            animation: spin 1s ease-in-out infinite;
+            margin-right: 10px;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Dynamic Fields */
+        .dynamic-field {
+            display: none;
+        }
+
+        .dynamic-field.active {
+            display: block;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        /* Property Details Fields */
+        .property-details-fields {
+            display: block;
+        }
+
+        .property-details-fields.hidden {
+            display: none;
+        }
+
+        /* Expats Service Box */
+        .expats-service-box {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 20px;
+            background-color: var(--light-gray);
+        }
+
+        .expats-service-box h4 {
+            margin-bottom: 15px;
+            color: var(--primary-blue);
+        }
+
+        /* Form Actions */
+        .form-actions {
+            display: flex;
+            justify-content: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-blue);
+            color: var(--white);
+            padding: 50px 0 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .footer-column h3 {
+            margin-bottom: 20px;
+            font-size: 18px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background-color: var(--accent-yellow);
+        }
+
+        .footer-column ul li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .footer-column a:hover {
+            color: var(--accent-yellow);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transition: all 0.3s;
+        }
+
+        .social-links a:hover {
+            background-color: var(--accent-yellow);
+            color: var(--dark-gray);
+        }
+
+        .contact-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        .contact-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transition: all 0.3s;
+        }
+
+        .contact-links a:hover {
+            background-color: var(--accent-yellow);
+            color: var(--dark-gray);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 14px;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .header-top {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .main-nav ul {
+                flex-wrap: wrap;
+            }
+            
+            .form-row {
+                flex-direction: column;
+                gap: 0;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .amenities-grid {
+                grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            }
+            
+            .section-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .section-number {
+                margin-bottom: 10px;
+            }
+            
+            .section-description {
+                margin-left: 0;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .main-nav ul {
+                flex-direction: column;
+            }
+            
+            .main-nav li {
+                width: 100%;
+            }
+            
+            .form-actions {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .form-actions .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <h1>Cambodia<span>Housing</span>.com</h1>
+                </div>
+                <div class="user-actions">
+                    <div class="language-selector">
+                        <button id="language-button">
+                            English
+                        </button>
+                        <div class="language-dropdown" id="language-dropdown">
+                            <button data-lang="en">English</button>
+                            <button data-lang="km">ខ្មែរ</button>
+                            <button data-lang="zh">中文</button>
+                        </div>
+                    </div>
+                    <a href="#" class="login-link">Sign In</a>
+                    <a href="#" class="btn">Post Property</a>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">For Rent</a></li>
+                    <li><a href="#">For Sale</a></li>
+                    <li><a href="#">Apartment/Condo</a></li>
+                    <li><a href="#">Commercial</a></li>
+                    <li><a href="#">House/Villa</a></li>
+                    <li><a href="#">Land</a></li>
+                    <li><a href="#">Car for Rent</a></li>
+                    <li><a href="#">Moto for Rent</a></li>
+                    <li><a href="#">Expats Service</a></li>
+                    <li><a href="#">Agents</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Post Your Property</h1>
+            <div class="breadcrumb">
+                <a href="#">Home</a> > <span>Post Property</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Single Page Form -->
+    <section class="single-page-form">
+        <div class="container">
+            <div class="success-message" id="success-message">
+                <i class="fas fa-check-circle"></i> Your property has been submitted successfully! It will be reviewed and published within 24 hours.
+            </div>
+            
+            <div class="form-container">
+                <form id="property-form" class="form-content" novalidate>
+                    <!-- Section 1: Basic Details -->
+                    <div class="form-section">
+                        <div class="section-header">
+                            <div class="section-number">1</div>
+                            <h2 class="section-title">Basic Details</h2>
+                        </div>
+                        <p class="section-description">Let's start with the basic information about your property</p>
+                        
+                        <div class="form-group">
+                            <label for="listing-type">Listing Type</label>
+                            <select id="listing-type" required>
+                                <option value="">Select Listing Type</option>
+                                <option value="rent">For Rent</option>
+                                <option value="sale">For Sale</option>
+                            </select>
+                            <div class="error-message">Please select a listing type</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="property-type">Type</label>
+                            <select id="property-type" required>
+                                <option value="">Select Type</option>
+                                <option value="apartment-condo">Apartment/Condo</option>
+                                <option value="office-space">Office Space</option>
+                                <option value="co-working">Co-Working Space</option>
+                                <option value="shophouse">Shophouse</option>
+                                <option value="villa">Villa</option>
+                                <option value="house">House</option>
+                                <option value="building">Building</option>
+                                <option value="land">Land</option>
+                                <option value="retail">Retail Space</option>
+                                <option value="room">Room</option>
+                                <option value="warehouse">Warehouse</option>
+                                <option value="factory">Factory</option>
+                                <option value="restaurant">Restaurant</option>
+                                <option value="car">Car</option>
+                                <option value="moto">Moto</option>
+                                <option value="expats-service">Expats Service</option>
+                            </select>
+                            <div class="error-message">Please select a type</div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="city-province">City/Province</label>
+                                <select id="city-province" required>
+                                    <option value="">Select City/Province</option>
+                                    <option value="phnom-penh">Phnom Penh</option>
+                                    <option value="siem-reap">Siem Reap</option>
+                                    <option value="sihanoukville">Sihanoukville</option>
+                                    <option value="preah-sihanouk">Preah Sihanouk</option>
+                                    <option value="battambang">Battambang</option>
+                                    <option value="kampong-cham">Kampong Cham</option>
+                                    <option value="kandal">Kandal</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <div class="error-message">Please select a city/province</div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="khan-district">Khan/District</label>
+                                <select id="khan-district" required>
+                                    <option value="">Select Khan/District</option>
+                                    <!-- Options will be populated by JavaScript -->
+                                </select>
+                                <div class="error-message">Please select a khan/district</div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="sangkat-commune">Sangkat/Commune</label>
+                            <select id="sangkat-commune" required>
+                                <option value="">Select Sangkat/Commune</option>
+                                <!-- Options will be populated by JavaScript -->
+                            </select>
+                            <div class="error-message">Please select a sangkat/commune</div>
+                        </div>
+                    </div>
+
+                    <!-- Section 2: Product Details -->
+                    <div class="form-section">
+                        <div class="section-header">
+                            <div class="section-number">2</div>
+                            <h2 class="section-title">Product Details</h2>
+                        </div>
+                        <p class="section-description">Tell us more about your property features</p>
+                        
+                        <!-- Vehicle Type Field (shown only for Car/Moto) -->
+                        <div class="form-group dynamic-field" id="vehicle-type-field">
+                            <label for="vehicle-type">Vehicle Type</label>
+                            <select id="vehicle-type">
+                                <option value="">Select Vehicle Type</option>
+                                <option value="motorcycle">Motorcycle</option>
+                                <option value="car">Car</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Expats Service Field (shown only for Expats Service) -->
+                        <div class="form-group dynamic-field" id="expats-service-field">
+                            <div class="expats-service-box">
+                                <h4>Select Expats Services</h4>
+                                <div class="amenities-grid">
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="service-visa">
+                                        <label for="service-visa">Visa, immigration, work permits</label>
+                                    </div>
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="service-housing">
+                                        <label for="service-housing">Assistance for finding housing (renting or buying)</label>
+                                    </div>
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="service-relocation">
+                                        <label for="service-relocation">Relocation / moving goods & customs help</label>
+                                    </div>
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="service-legal">
+                                        <label for="service-legal">Legal / corporate registration, tax advice</label>
+                                    </div>
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="service-health">
+                                        <label for="service-health">Health insurance, medical services</label>
+                                    </div>
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="service-banking">
+                                        <label for="service-banking">Setting up bank accounts, phone / SIM</label>
+                                    </div>
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="service-language">
+                                        <label for="service-language">Language, integration, translation services</label>
+                                    </div>
+                                </div>
+                                <div class="form-group" style="margin-top: 15px;">
+                                    <label for="service-other">Other Services (please specify)</label>
+                                    <textarea id="service-other" rows="3" placeholder="Describe any other services you offer"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Property Details Fields (hidden for Car/Moto/Expats Service) -->
+                        <div class="property-details-fields" id="property-details-fields">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="bedrooms">Bedrooms</label>
+                                    <input type="number" id="bedrooms" placeholder="Enter number of bedrooms" min="0">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="bathrooms">Bathrooms</label>
+                                    <input type="number" id="bathrooms" placeholder="Enter number of bathrooms" min="1">
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="size">Size (m²)</label>
+                                <input type="number" id="size" placeholder="Enter property size" min="1">
+                                <div class="error-message">Please enter a valid property size</div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>Amenities</label>
+                                <div class="amenities-grid">
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="amenity-parking">
+                                        <label for="amenity-parking">Parking</label>
+                                    </div>
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="amenity-pool">
+                                        <label for="amenity-pool">Swimming Pool</label>
+                                    </div>
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="amenity-gym">
+                                        <label for="amenity-gym">Gym</label>
+                                    </div>
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="amenity-security">
+                                        <label for="amenity-security">Security</label>
+                                    </div>
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="amenity-elevator">
+                                        <label for="amenity-elevator">Elevator</label>
+                                    </div>
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="amenity-balcony">
+                                        <label for="amenity-balcony">Balcony</label>
+                                    </div>
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="amenity-furnished">
+                                        <label for="amenity-furnished">Furnished</label>
+                                    </div>
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="amenity-aircon">
+                                        <label for="amenity-aircon">Air Conditioning</label>
+                                    </div>
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="amenity-wifi">
+                                        <label for="amenity-wifi">WiFi</label>
+                                    </div>
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="amenity-garden">
+                                        <label for="amenity-garden">Garden</label>
+                                    </div>
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="amenity-sauna">
+                                        <label for="amenity-sauna">Sauna</label>
+                                    </div>
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="amenity-steam">
+                                        <label for="amenity-steam">Steam Room</label>
+                                    </div>
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="amenity-generator">
+                                        <label for="amenity-generator">Generator</label>
+                                    </div>
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="amenity-pet">
+                                        <label for="amenity-pet">Allow Pet</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="price">Price ($)</label>
+                            <input type="number" id="price" placeholder="Enter property price" min="1" required>
+                            <div class="error-message">Please enter a valid price</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="title">Title</label>
+                            <input type="text" id="title" placeholder="e.g. Modern Apartment in BKK1" maxlength="100" required>
+                            <div class="error-message">Please enter a property title</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="description">Property Description</label>
+                            <textarea id="description" rows="5" placeholder="Describe your property in detail" maxlength="2000" required></textarea>
+                            <div class="error-message">Please enter a property description</div>
+                            <div class="char-count"><span id="char-count">0</span>/2000 characters</div>
+                        </div>
+                    </div>
+
+                    <!-- Section 3: Photos -->
+                    <div class="form-section">
+                        <div class="section-header">
+                            <div class="section-number">3</div>
+                            <h2 class="section-title">Photos</h2>
+                        </div>
+                        <p class="section-description">Upload high-quality photos of your property. First image will be the cover photo.</p>
+                        
+                        <div class="image-upload" id="image-upload-area">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                            <p>Drag & Drop your images here</p>
+                            <p>or</p>
+                            <button type="button" class="btn">Browse Files</button>
+                            <input type="file" id="file-input" multiple accept="image/*" style="display: none;">
+                        </div>
+                        
+                        <div class="image-preview" id="image-preview">
+                            <!-- Images will be previewed here -->
+                        </div>
+                    </div>
+
+                    <!-- Section 4: Contact Info -->
+                    <div class="form-section">
+                        <div class="section-header">
+                            <div class="section-number">4</div>
+                            <h2 class="section-title">Contact Information</h2>
+                        </div>
+                        <p class="section-description">How should potential buyers/renters contact you?</p>
+                        
+                        <div class="form-group">
+                            <label for="contact-name">Your Name</label>
+                            <input type="text" id="contact-name" placeholder="Enter your full name" required>
+                            <div class="error-message">Please enter your name</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-email">Email Address</label>
+                            <input type="email" id="contact-email" placeholder="Enter your email" required>
+                            <div class="error-message">Please enter a valid email address</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-phone">Phone Number</label>
+                            <input type="tel" id="contact-phone" placeholder="Enter your phone number" required>
+                            <div class="error-message">Please enter a valid phone number</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-role">Your Role</label>
+                            <select id="contact-role">
+                                <option value="owner">Property Owner</option>
+                                <option value="agent">Real Estate Agent</option>
+                                <option value="developer">Property Developer</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="terms" required>
+                                <label for="terms">I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></label>
+                            </div>
+                            <div class="error-message">You must agree to the terms and conditions</div>
+                        </div>
+                    </div>
+
+                    <!-- Section 5: Review & Submit -->
+                    <div class="form-section">
+                        <div class="section-header">
+                            <div class="section-number">5</div>
+                            <h2 class="section-title">Review & Submit</h2>
+                        </div>
+                        <p class="section-description">Please review your property details before submitting</p>
+                        
+                        <div class="form-group">
+                            <h3>Basic Information</h3>
+                            <div id="review-basic" class="price-preview">
+                                <!-- Basic info will be displayed here -->
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <h3>Product Details</h3>
+                            <div id="review-details" class="price-preview">
+                                <!-- Property details will be displayed here -->
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <h3>Contact Information</h3>
+                            <div id="review-contact" class="price-preview">
+                                <!-- Contact info will be displayed here -->
+                            </div>
+                        </div>
+                        
+                        <div class="price-preview">
+                            <h3>Listing Package</h3>
+                            <div class="price-details">
+                                <span>Basic Listing (30 days)</span>
+                                <span>Free</span>
+                            </div>
+                            <div class="price-details">
+                                <span>Featured Upgrade</span>
+                                <span>$0.00</span>
+                            </div>
+                            <div class="price-total">
+                                <span>Total</span>
+                                <span>$0.00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Form Actions -->
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-success" id="submit-listing">
+                            <span class="spinner" id="submit-spinner"></span>
+                            Submit Listing
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>About CambodiaHousing</h3>
+                    <p>Cambodia's premier real estate platform connecting buyers, sellers, renters, and agents across the country.</p>
+                    <div class="social-links">
+                        <a href="https://web.facebook.com/CambodiaHousing" aria-label="Facebook" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://x.com/camproperty168" aria-label="Twitter" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/cambodiahousing/" aria-label="Instagram" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/@CambodiaHousing" aria-label="YouTube" target="_blank"><i class="fab fa-youtube"></i></a>
+                        <a href="https://www.tiktok.com/@cambodiahousing" aria-label="TikTok" target="_blank"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">List Your Property</a></li>
+                        <li><a href="#">Find an Agent</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Property Types</h3>
+                    <ul>
+                        <li><a href="#">Houses for Rent</a></li>
+                        <li><a href="#">Apartments for Sale</a></li>
+                        <li><a href="#">Commercial Properties</a></li>
+                        <li><a href="#">Land & Plots</a></li>
+                        <li><a href="#">Condos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Unit 812, #DDT Tower, Diamond Island, Khan Chamkar Mon, Phnom Penh</li>
+                        <li><i class="fas fa-phone"></i> +855 95 789 219</li>
+                        <li><i class="fas fa-envelope"></i> cam.properties168@gmail.com</li>
+                    </ul>
+                    <div class="contact-links">
+                        <a href="https://wa.me/+85595789219" aria-label="WhatsApp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://t.me/CambodiaHousing" aria-label="Telegram" target="_blank"><i class="fab fa-telegram"></i></a>
+                        <a href="https://line.me/ti/p/oSKhgbGGiD" aria-label="Line" target="_blank"><i class="fab fa-line"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 CambodiaHousing.com. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Data for provinces, khans and sangkats
+        const locationData = {
+            "phnom-penh": {
+                name: "Phnom Penh",
+                districts: {
+                    "daun-penh": {
+                        name: "Daun Penh",
+                        sangkats: [
+                            "Phsar Thmei Ti Muoy",
+                            "Phsar Thmei Ti Pir",
+                            "Phsar Thmei Ti Bei",
+                            "Phsar Kandal Ti Muoy",
+                            "Phsar Kandal Ti Pir",
+                            "Phsar Chas",
+                            "Srah Chak",
+                            "Wat Phnom",
+                            "Chaktomuk"
+                        ]
+                    },
+                    "7-makara": {
+                        name: "7 Makara",
+                        sangkats: [
+                            "Ou Ruessei Ti Muoy",
+                            "Ou Ruessei Ti Pir",
+                            "Ou Ruessei Ti Bei",
+                            "Ou Ruessei Ti Buon",
+                            "Monourom",
+                            "Mittapheap",
+                            "Veal Vong",
+                            "Boeung Prolit"
+                        ]
+                    },
+                    "toul-kork": {
+                        name: "Toul Kork",
+                        sangkats: [
+                            "Teuk L'ak Ti Muoy",
+                            "Teuk L'ak Ti Pir",
+                            "Teuk L'ak Ti Bei",
+                            "Phsar Depou Ti Muoy",
+                            "Phsar Depou Ti Pir",
+                            "Phsar Depou Ti Bei",
+                            "Boeung Kak Ti Muoy",
+                            "Boeung Kak Ti Pir",
+                            "Boeung Salang"
+                        ]
+                    },
+                    "boeung-keng-kang": {
+                        name: "Boeung Keng Kang",
+                        sangkats: [
+                            "BKK I",
+                            "BKK II",
+                            "BKK III",
+                            "Olympic",
+                            "Tumnob Tuek",
+                            "Tuol Svay Prey Ti Muoy",
+                            "Tuol Svay Prey Ti Pir"
+                        ]
+                    },
+                    "chamkarmon": {
+                        name: "Chamkar Mon",
+                        sangkats: [
+                            "Tonle Bassac",
+                            "Tuol Tum Poung Ti Muoy",
+                            "Tuol Tum Poung Ti Pir",
+                            "Boeung Trabaek",
+                            "Phsar Daeum Thkov"
+                        ]
+                    },
+                    "meanchey": {
+                        name: "Mean Chey",
+                        sangkats: [
+                            "Stueng Mean Chey Ti Muoy",
+                            "Stueng Mean Chey Ti Pir",
+                            "Stueng Mean Chey Ti Bei",
+                            "Boeung Tompun Ti Muoy",
+                            "Boeung Tompun Ti Pir"
+                        ]
+                    },
+                    "russey-keo": {
+                        name: "Russey Keo",
+                        sangkats: [
+                            "Tuol Sangkae Ti Muoy",
+                            "Tuol Sangkae Ti Pir",
+                            "Chraing Chamreh Ti Muoy",
+                            "Chraing Chamreh Ti Pir",
+                            "Kilometre",
+                            "Svay Pak",
+                            "Ruessei Kaev"
+                        ]
+                    },
+                    "sen-sok": {
+                        name: "Sen Sok",
+                        sangkats: [
+                            "Phnom Penh Thmei",
+                            "Teuk Thla",
+                            "Krang Thnong",
+                            "Khmuonh",
+                            "Ou Baek K'am"
+                        ]
+                    },
+                    "chroy-changvar": {
+                        name: "Chroy Changvar",
+                        sangkats: [
+                            "Chroy Changvar",
+                            "Preaek Ta Sek",
+                            "Preaek Lieb",
+                            "Bak Kaeng",
+                            "Koh Dach"
+                        ]
+                    },
+                    "dangkao": {
+                        name: "Dangkao",
+                        sangkats: [
+                            "Dangkao",
+                            "Prey Veng",
+                            "Prey Sa",
+                            "Cheung Aek",
+                            "Spean Thma",
+                            "Kong Noy",
+                            "Pong Tuek",
+                            "Prek Kampeus",
+                            "Sak Sampeuv",
+                            "Roluoh",
+                            "Tien"
+                        ]
+                    }
+                }
+            },
+            "preah-sihanouk": {
+                name: "Preah Sihanouk",
+                districts: {
+                    "khan-mittapheap": {
+                        name: "Khan Mittapheap",
+                        sangkats: [
+                            "Sangkat 1",
+                            "Sangkat 2",
+                            "Sangkat 3"
+                        ]
+                    },
+                    "khan-buon": {
+                        name: "Khan Buon",
+                        sangkats: [
+                            "Sangkat 4",
+                            "Sangkat 2",
+                            "Sangkat 3",
+                            "Sangkat Phum Thmey"
+                        ]
+                    },
+                    "khan-prey-nob": {
+                        name: "Khan Prey Nob",
+                        sangkats: [
+                            "Sangkat Bit Traing",
+                            "Sangkat Ream",
+                            "Sangkat Samrong",
+                            "Sangkat Tuol Totueng",
+                            "Sangkat Tomnob Rolok"
+                        ]
+                    },
+                    "khan-stueng-hav": {
+                        name: "Khan Stueng Hav",
+                        sangkats: [
+                            "Sangkat Stueng Hav Muoy",
+                            "Sangkat Stueng Hav Pir"
+                        ]
+                    }
+                }
+            },
+            "kandal": {
+                name: "Kandal",
+                districts: {
+                    "krong-ta-khmau": {
+                        name: "Krong Ta Khmau Municipality",
+                        sangkats: [
+                            "Kampong Samnanh",
+                            "Preaek Hou",
+                            "Ta Kdol",
+                            "Ta Khmau",
+                            "Daeum Mien",
+                            "Preaek Ruessei",
+                            "Svay Rolum",
+                            "Kaoh Anlong Chen",
+                            "Setbou",
+                            "Roka Khpos"
+                        ]
+                    },
+                    "sampeou-poun": {
+                        name: "Sampeou Poun Municipality",
+                        sangkats: [
+                            "Chheu Kmau",
+                            "Preaek Chrey",
+                            "Preaek Sdei",
+                            "Chrouy Ta Kaev",
+                            "Sampeou Poun"
+                        ]
+                    },
+                    "akreiy-ksatr": {
+                        name: "Akreiy Ksatr Municipality",
+                        sangkats: [
+                            "Akreiy Ksatr",
+                            "Bak Dav",
+                            "Barong",
+                            "Kaoh Oknha Tei",
+                            "Peam Oknha Ong",
+                            "Preaek Ampil",
+                            "Preaek Luong",
+                            "Preaek Ta Kov",
+                            "Preaek Kmeng",
+                            "Sarikakaev",
+                            "Svay Chrum"
+                        ]
+                    }
+                }
+            },
+            "siem-reap": {
+                name: "Siem Reap",
+                districts: {
+                    "krong-siem-reap": {
+                        name: "Krong Siem Reap Municipality",
+                        sangkats: [
+                            "Sla Kram",
+                            "Svay Dankum",
+                            "Kouk Chak",
+                            "Sala Kamraeuk",
+                            "Nokor Thum",
+                            "Chreav",
+                            "Chong Knies",
+                            "Sambuor",
+                            "Siem Reap",
+                            "Srangae",
+                            "Krabei Riel",
+                            "Tuek Vil"
+                        ]
+                    }
+                }
+            }
+        };
+
+        document.addEventListener('DOMContentLoaded', function() {
+            // Form elements
+            const form = document.getElementById('property-form');
+            const successMessage = document.getElementById('success-message');
+            const submitSpinner = document.getElementById('submit-spinner');
+            
+            // Location dropdowns
+            const cityProvinceSelect = document.getElementById('city-province');
+            const khanDistrictSelect = document.getElementById('khan-district');
+            const sangkatCommuneSelect = document.getElementById('sangkat-commune');
+            
+            // Property type and dynamic fields
+            const propertyTypeSelect = document.getElementById('property-type');
+            const vehicleTypeField = document.getElementById('vehicle-type-field');
+            const expatsServiceField = document.getElementById('expats-service-field');
+            const propertyDetailsFields = document.getElementById('property-details-fields');
+            
+            // Language selector
+            const languageButton = document.getElementById('language-button');
+            const languageDropdown = document.getElementById('language-dropdown');
+            
+            // Initialize location dropdowns
+            initializeLocationDropdowns();
+            
+            // Property type change handler
+            propertyTypeSelect.addEventListener('change', function() {
+                updateDynamicFields();
+                updateReviewContent();
+            });
+            
+            // Language selector functionality
+            languageButton.addEventListener('click', function() {
+                languageDropdown.classList.toggle('show');
+            });
+            
+            // Close language dropdown when clicking outside
+            document.addEventListener('click', function(e) {
+                if (!languageButton.contains(e.target) && !languageDropdown.contains(e.target)) {
+                    languageDropdown.classList.remove('show');
+                }
+            });
+            
+            // Language selection
+            const languageOptions = document.querySelectorAll('.language-dropdown button');
+            languageOptions.forEach(option => {
+                option.addEventListener('click', function() {
+                    const selectedLang = this.getAttribute('data-lang');
+                    const langText = this.textContent.trim();
+                    
+                    // Update language button
+                    languageButton.textContent = langText;
+                    
+                    // Close dropdown
+                    languageDropdown.classList.remove('show');
+                    
+                    // In a real implementation, this would change the site language
+                    console.log('Language changed to: ' + selectedLang);
+                });
+            });
+            
+            // Update dynamic fields based on property type
+            function updateDynamicFields() {
+                const propertyType = propertyTypeSelect.value;
+                
+                // Hide all dynamic fields first
+                vehicleTypeField.classList.remove('active');
+                expatsServiceField.classList.remove('active');
+                
+                // Show property details fields by default
+                propertyDetailsFields.classList.remove('hidden');
+                
+                // Show relevant fields based on property type
+                if (propertyType === 'car' || propertyType === 'moto') {
+                    vehicleTypeField.classList.add('active');
+                    // Hide property details fields for Car/Moto
+                    propertyDetailsFields.classList.add('hidden');
+                } else if (propertyType === 'expats-service') {
+                    expatsServiceField.classList.add('active');
+                    // Hide property details fields for Expats Service
+                    propertyDetailsFields.classList.add('hidden');
+                }
+            }
+            
+            // Character count for description
+            const descriptionField = document.getElementById('description');
+            const charCount = document.getElementById('char-count');
+            
+            descriptionField.addEventListener('input', function() {
+                charCount.textContent = this.value.length;
+                updateReviewContent();
+            });
+            
+            // Image upload functionality
+            const imageUploadArea = document.getElementById('image-upload-area');
+            const fileInput = document.getElementById('file-input');
+            const imagePreview = document.getElementById('image-preview');
+            
+            imageUploadArea.addEventListener('click', function() {
+                fileInput.click();
+            });
+            
+            fileInput.addEventListener('change', function(e) {
+                const files = e.target.files;
+                handleFiles(files);
+            });
+            
+            // Handle drag and drop
+            imageUploadArea.addEventListener('dragover', function(e) {
+                e.preventDefault();
+                imageUploadArea.style.borderColor = 'var(--primary-blue)';
+                imageUploadArea.style.backgroundColor = 'rgba(26, 75, 140, 0.05)';
+            });
+            
+            imageUploadArea.addEventListener('dragleave', function() {
+                imageUploadArea.style.borderColor = 'var(--border-color)';
+                imageUploadArea.style.backgroundColor = 'transparent';
+            });
+            
+            imageUploadArea.addEventListener('drop', function(e) {
+                e.preventDefault();
+                imageUploadArea.style.borderColor = 'var(--border-color)';
+                imageUploadArea.style.backgroundColor = 'transparent';
+                
+                const files = e.dataTransfer.files;
+                handleFiles(files);
+            });
+            
+            function handleFiles(files) {
+                for (let i = 0; i < files.length; i++) {
+                    const file = files[i];
+                    
+                    if (!file.type.match('image.*')) continue;
+                    
+                    const reader = new FileReader();
+                    
+                    reader.onload = function(e) {
+                        const previewItem = document.createElement('div');
+                        previewItem.className = 'preview-item';
+                        
+                        const img = document.createElement('img');
+                        img.src = e.target.result;
+                        
+                        const removeBtn = document.createElement('button');
+                        removeBtn.className = 'remove-btn';
+                        removeBtn.innerHTML = '<i class="fas fa-times"></i>';
+                        removeBtn.addEventListener('click', function() {
+                            previewItem.remove();
+                        });
+                        
+                        previewItem.appendChild(img);
+                        previewItem.appendChild(removeBtn);
+                        imagePreview.appendChild(previewItem);
+                    };
+                    
+                    reader.readAsDataURL(file);
+                }
+            }
+            
+            // Initialize location dropdowns
+            function initializeLocationDropdowns() {
+                updateKhanDistrictOptions();
+                
+                // Add event listeners for location dropdowns
+                cityProvinceSelect.addEventListener('change', updateKhanDistrictOptions);
+                khanDistrictSelect.addEventListener('change', updateSangkatCommuneOptions);
+                
+                // Add event listeners for real-time review updates
+                const formFields = form.querySelectorAll('input, select, textarea');
+                formFields.forEach(field => {
+                    field.addEventListener('change', updateReviewContent);
+                    field.addEventListener('input', updateReviewContent);
+                });
+            }
+            
+            // Function to update Khan/District options based on selected city/province
+            function updateKhanDistrictOptions() {
+                const selectedCity = cityProvinceSelect.value;
+                
+                // Clear existing options
+                khanDistrictSelect.innerHTML = '<option value="">Select Khan/District</option>';
+                sangkatCommuneSelect.innerHTML = '<option value="">Select Sangkat/Commune</option>';
+                
+                if (selectedCity && locationData[selectedCity]) {
+                    // Add districts for selected province
+                    Object.keys(locationData[selectedCity].districts).forEach(district => {
+                        const option = document.createElement('option');
+                        option.value = district;
+                        option.textContent = locationData[selectedCity].districts[district].name;
+                        khanDistrictSelect.appendChild(option);
+                    });
+                } else if (selectedCity === 'other') {
+                    // For other provinces, add generic districts
+                    const districts = [
+                        "Central District",
+                        "North District",
+                        "South District",
+                        "East District",
+                        "West District"
+                    ];
+                    
+                    districts.forEach(district => {
+                        const option = document.createElement('option');
+                        option.value = district.toLowerCase().replace(/\s+/g, '-');
+                        option.textContent = district;
+                        khanDistrictSelect.appendChild(option);
+                    });
+                }
+                
+                updateReviewContent();
+            }
+            
+            // Function to update Sangkat/Commune options based on selected Khan/District
+            function updateSangkatCommuneOptions() {
+                const selectedCity = cityProvinceSelect.value;
+                const selectedDistrict = khanDistrictSelect.value;
+                
+                // Clear existing options
+                sangkatCommuneSelect.innerHTML = '<option value="">Select Sangkat/Commune</option>';
+                
+                if (selectedCity && selectedDistrict && locationData[selectedCity] && locationData[selectedCity].districts[selectedDistrict]) {
+                    // Add sangkats for selected district
+                    locationData[selectedCity].districts[selectedDistrict].sangkats.forEach(sangkat => {
+                        const option = document.createElement('option');
+                        option.value = sangkat.toLowerCase().replace(/\s+/g, '-');
+                        option.textContent = sangkat;
+                        sangkatCommuneSelect.appendChild(option);
+                    });
+                } else if (selectedDistrict) {
+                    // For other districts, add generic communes
+                    const communes = [
+                        "Central Commune",
+                        "North Commune",
+                        "South Commune",
+                        "East Commune",
+                        "West Commune"
+                    ];
+                    
+                    communes.forEach(commune => {
+                        const option = document.createElement('option');
+                        option.value = commune.toLowerCase().replace(/\s+/g, '-');
+                        option.textContent = commune;
+                        sangkatCommuneSelect.appendChild(option);
+                    });
+                }
+                
+                updateReviewContent();
+            }
+            
+            // Update review content
+            function updateReviewContent() {
+                // Basic information
+                const listingType = document.getElementById('listing-type').value;
+                const propertyType = document.getElementById('property-type').value;
+                const cityProvince = document.getElementById('city-province').value;
+                const khanDistrict = document.getElementById('khan-district').value;
+                const sangkatCommune = document.getElementById('sangkat-commune').value;
+                
+                document.getElementById('review-basic').innerHTML = `
+                    <p><strong>Listing Type:</strong> ${listingType === 'rent' ? 'For Rent' : 'For Sale'}</p>
+                    <p><strong>Type:</strong> ${document.getElementById('property-type').options[document.getElementById('property-type').selectedIndex].text}</p>
+                    <p><strong>Location:</strong> ${sangkatCommune}, ${khanDistrict}, ${cityProvince}</p>
+                `;
+                
+                // Property details
+                const price = document.getElementById('price').value;
+                const title = document.getElementById('title').value;
+                const description = document.getElementById('description').value;
+                
+                // Get vehicle type if applicable
+                let vehicleTypeInfo = '';
+                if (propertyType === 'car' || propertyType === 'moto') {
+                    const vehicleType = document.getElementById('vehicle-type').value;
+                    if (vehicleType) {
+                        vehicleTypeInfo = `<p><strong>Vehicle Type:</strong> ${vehicleType.charAt(0).toUpperCase() + vehicleType.slice(1)}</p>`;
+                    }
+                }
+                
+                // Get expats services if applicable
+                let expatsServicesInfo = '';
+                if (propertyType === 'expats-service') {
+                    const expatsServices = [];
+                    document.querySelectorAll('#expats-service-field input[type="checkbox"]:checked').forEach(checkbox => {
+                        expatsServices.push(checkbox.nextElementSibling.textContent);
+                    });
+                    if (expatsServices.length > 0) {
+                        expatsServicesInfo = `<p><strong>Expats Services:</strong> ${expatsServices.join(', ')}</p>`;
+                    }
+                    
+                    // Add other services info
+                    const otherServices = document.getElementById('service-other').value;
+                    if (otherServices) {
+                        expatsServicesInfo += `<p><strong>Other Services:</strong> ${otherServices}</p>`;
+                    }
+                }
+                
+                // Get property details if applicable
+                let propertyDetailsInfo = '';
+                if (propertyType !== 'car' && propertyType !== 'moto' && propertyType !== 'expats-service') {
+                    const bedrooms = document.getElementById('bedrooms').value;
+                    const bathrooms = document.getElementById('bathrooms').value;
+                    const size = document.getElementById('size').value;
+                    
+                    // Get selected amenities
+                    const amenities = [];
+                    document.querySelectorAll('.amenities-grid input[type="checkbox"]:checked').forEach(checkbox => {
+                        amenities.push(checkbox.nextElementSibling.textContent);
+                    });
+                    
+                    propertyDetailsInfo = `
+                        <p><strong>Bedrooms:</strong> ${bedrooms || 'Not specified'}</p>
+                        <p><strong>Bathrooms:</strong> ${bathrooms || 'Not specified'}</p>
+                        <p><strong>Size:</strong> ${size ? size + ' m²' : 'Not specified'}</p>
+                        <p><strong>Amenities:</strong> ${amenities.length > 0 ? amenities.join(', ') : 'None selected'}</p>
+                    `;
+                }
+                
+                document.getElementById('review-details').innerHTML = `
+                    <p><strong>Title:</strong> ${title}</p>
+                    <p><strong>Description:</strong> ${description.substring(0, 100)}${description.length > 100 ? '...' : ''}</p>
+                    ${vehicleTypeInfo}
+                    ${expatsServicesInfo}
+                    ${propertyDetailsInfo}
+                    <p><strong>Price:</strong> $${price}</p>
+                `;
+                
+                // Contact information
+                const contactName = document.getElementById('contact-name').value;
+                const contactEmail = document.getElementById('contact-email').value;
+                const contactPhone = document.getElementById('contact-phone').value;
+                const contactRole = document.getElementById('contact-role').value;
+                
+                document.getElementById('review-contact').innerHTML = `
+                    <p><strong>Name:</strong> ${contactName}</p>
+                    <p><strong>Email:</strong> ${contactEmail}</p>
+                    <p><strong>Phone:</strong> ${contactPhone}</p>
+                    <p><strong>Role:</strong> ${document.getElementById('contact-role').options[document.getElementById('contact-role').selectedIndex].text}</p>
+                `;
+            }
+            
+            // Form submission
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Validate all required fields
+                let allValid = true;
+                const requiredFields = form.querySelectorAll('[required]');
+                
+                requiredFields.forEach(field => {
+                    // Reset error state
+                    field.closest('.form-group').classList.remove('error');
+                    
+                    // Check if field is empty or invalid
+                    if (!field.value.trim() || !field.checkValidity()) {
+                        field.closest('.form-group').classList.add('error');
+                        allValid = false;
+                    }
+                    
+                    // Special validation for email
+                    if (field.type === 'email' && field.value.trim()) {
+                        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                        if (!emailRegex.test(field.value)) {
+                            field.closest('.form-group').classList.add('error');
+                            allValid = false;
+                        }
+                    }
+                    
+                    // Special validation for phone
+                    if (field.id === 'contact-phone' && field.value.trim()) {
+                        const phoneRegex = /^[0-9+\-\s()]{10,}$/;
+                        if (!phoneRegex.test(field.value)) {
+                            field.closest('.form-group').classList.add('error');
+                            allValid = false;
+                        }
+                    }
+                });
+                
+                if (allValid) {
+                    // Show loading spinner
+                    submitSpinner.style.display = 'inline-block';
+                    
+                    // In a real implementation, this would send the form data to a server
+                    setTimeout(() => {
+                        // Hide form and show success message
+                        document.querySelector('.form-container').style.display = 'none';
+                        successMessage.style.display = 'block';
+                        
+                        // Reset form after successful submission
+                        form.reset();
+                        
+                        // Redirect to home page after 3 seconds
+                        setTimeout(() => {
+                            window.location.href = 'index.html';
+                        }, 3000);
+                    }, 2000);
+                } else {
+                    // Scroll to first error
+                    const firstError = form.querySelector('.error');
+                    if (firstError) {
+                        firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    }
+                }
+            });
+            
+            // Real-time validation for fields
+            const formFields = form.querySelectorAll('input, select, textarea');
+            formFields.forEach(field => {
+                field.addEventListener('blur', function() {
+                    if (this.hasAttribute('required')) {
+                        if (!this.value.trim() || !this.checkValidity()) {
+                            this.closest('.form-group').classList.add('error');
+                        } else {
+                            this.closest('.form-group').classList.remove('error');
+                        }
+                    }
+                });
+            });
+            
+            // Initialize dynamic fields and review content
+            updateDynamicFields();
+            updateReviewContent();
+        });
+    </script>
+</body>
+</html>
